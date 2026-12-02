@@ -19,6 +19,7 @@ defineOgImage("Default", { title: site.name });
   <AppMain class="flex flex-col gap-8">
     <div class="flex flex-col gap-6">
       <AppMainHeader
+        v-if="site.name"
         :title="site.name"
         intro="Hi, I'm"
         intro-class="rotate-3"

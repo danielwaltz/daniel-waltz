@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import rangi from "@comark/nuxt/plugins/rangi";
+import rangi from "@comark/vue/plugins/rangi";
 import { Motion } from "motion-v";
 import { nord } from "rangi/themes";
 
@@ -61,7 +61,6 @@ useSeoMeta({
   ogTitle: title,
   ogType: "article",
   articlePublishedTime: date,
-  articleAuthor: site.name,
   twitterLabel1: "Author",
   twitterData1: site.name,
   twitterLabel2: "Read Time",
