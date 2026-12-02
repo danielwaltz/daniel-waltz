@@ -195,8 +195,8 @@ importers:
         specifier: ^5.0.17
         version: 5.0.17(postcss@8.5.34)
       '@danielwaltz/eslint-config':
-        specifier: ^4.2.0
-        version: 4.2.0(429ec364e348bf60d546d1db1802724e)
+        specifier: ^4.2.1
+        version: 4.2.1(429ec364e348bf60d546d1db1802724e)
       '@iconify-json/lucide':
         specifier: ^1.2.163
         version: 1.2.163
@@ -539,8 +539,8 @@ packages:
     peerDependencies:
       postcss: ^8.4
 
-  '@danielwaltz/eslint-config@4.2.0':
-    resolution: {integrity: sha512-RfEDuP1Yv+HhHgeUKYVv/HVhjCNtSRPI0D1bvxxBnp+rkkCnD8ZSdM799cHmFu6klXOSC9J4Gr0rFusa21wWmA==}
+  '@danielwaltz/eslint-config@4.2.1':
+    resolution: {integrity: sha512-cZTC3X9sVEss670cezlIoT2ECWLXlk4CKk9H+DTr9mk9E97YjgssXh9OOOq0l+ZK9zrqrh2rjN0vR49+BV3DsQ==}
     peerDependencies:
       eslint: '>=9'
       prettier: '>=3'
@@ -7489,7 +7489,7 @@ snapshots:
     dependencies:
       postcss: 8.5.34
 
-  '@danielwaltz/eslint-config@4.2.0(429ec364e348bf60d546d1db1802724e)':
+  '@danielwaltz/eslint-config@4.2.1(429ec364e348bf60d546d1db1802724e)':
     dependencies:
       '@e18e/eslint-plugin': 0.8.1(eslint@10.16.0(jiti@2.7.0)(supports-color@10.2.2))
       '@sxzz/eslint-config': 8.9.2(5804846b4d653ac77d87cda885f666f8)
@@ -9103,7 +9103,6 @@ snapshots:
       ufo: 1.6.4
     optionalDependencies:
       valibot: 1.5.0(typescript-native-bridge@6.0.3-bridge.19.tsgo.7.0.2)
-      zod: 3.25.76
     transitivePeerDependencies:
       - '@nuxt/schema'
       - confbox
@@ -9218,7 +9217,6 @@ snapshots:
       ultrahtml: 1.7.0
     optionalDependencies:
       valibot: 1.5.0(typescript-native-bridge@6.0.3-bridge.19.tsgo.7.0.2)
-      zod: 3.25.76
     transitivePeerDependencies:
       - '@nuxt/schema'
       - '@oxc-project/types'
@@ -13532,7 +13530,6 @@ snapshots:
       sharp: 0.35.6(@types/node@26.6.11)
       unifont: 1.0.3
       valibot: 1.5.0(typescript-native-bridge@6.0.3-bridge.19.tsgo.7.0.2)
-      zod: 3.25.76
     transitivePeerDependencies:
       - '@farmfe/core'
       - '@nuxt/schema'

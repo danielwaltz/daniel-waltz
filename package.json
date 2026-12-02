@@ -30,7 +30,7 @@
   "devDependencies": {
     "@comark/vue": "^0.9.2",
     "@csstools/postcss-oklab-function": "^5.0.17",
-    "@danielwaltz/eslint-config": "^4.2.0",
+    "@danielwaltz/eslint-config": "^4.2.1",
     "@iconify-json/lucide": "^1.2.163",
     "@iconify-json/simple-icons": "^1.2.105",
     "@nuxt/a11y": "1.0.0-alpha.1",
