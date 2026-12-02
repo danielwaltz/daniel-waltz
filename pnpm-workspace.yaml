@@ -1,8 +1,17 @@
+minimumReleaseAge: 0
+minimumReleaseAgeExcludePrune: true
+
+trustPolicy: no-downgrade
+
+trustPolicyExcludePrune: true
+
+shellEmulator: true
+
 overrides:
   typescript: npm:typescript-native-bridge@^6.0.3-bridge.19.tsgo.7.0.2
+
 allowBuilds:
   esbuild: true
   sharp: true
   unrs-resolver: true
   vue-demi: true
-minimumReleaseAge: 0
