@@ -47,7 +47,7 @@ export default defineNuxtConfig({
     },
   },
   future: {
-    // compatibilityVersion: 5,
+    compatibilityVersion: 5,
   },
   experimental: {
     asyncContext: true,

@@ -1,11 +1,11 @@
 import type {
   RouteLocationAsRelative,
   RouteLocationResolved,
+  RouteMap,
 } from "vue-router";
-import type { RouteNamedMap } from "vue-router/auto-routes";
 
 export function useRouteLinks<
-  TItem extends RouteLocationAsRelative<keyof RouteNamedMap>,
+  TItem extends RouteLocationAsRelative<keyof RouteMap>,
 >(items: TItem[]) {
   const router = useRouter();
   const route = useRoute();
