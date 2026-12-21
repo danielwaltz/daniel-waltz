@@ -27,10 +27,8 @@
     "test": "pnpm fmt:check && pnpm lint && pnpm typecheck",
     "typecheck": "nuxt typecheck"
   },
-  "dependencies": {
-    "@comark/plugin-rangi": "^0.10.1"
-  },
   "devDependencies": {
+    "@comark/plugin-rangi": "^0.10.1",
     "@comark/vue": "^0.10.1",
     "@csstools/postcss-oklab-function": "^5.0.17",
     "@danielwaltz/eslint-config": "^4.2.1",
