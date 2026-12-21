@@ -27,6 +27,9 @@
     "test": "pnpm fmt:check && pnpm lint && pnpm typecheck",
     "typecheck": "nuxt typecheck"
   },
+  "dependencies": {
+    "@comark/plugin-rangi": "^0.10.1"
+  },
   "devDependencies": {
     "@comark/vue": "^0.10.1",
     "@csstools/postcss-oklab-function": "^5.0.17",
@@ -57,15 +60,12 @@
     "rangi": "^2.2.0",
     "reka-ui": "^2.12.0",
     "remark-reading-time": "^2.1.0",
-    "typescript": "npm:typescript-native-bridge@6.0.3-bridge.23.tsgo.7.0.2",
+    "tsrs": "^7.1.0",
     "unocss": "^66.14.0",
     "valibot": "^1.6.0",
     "vite": "^8.4.5",
     "vue": "^3.5.48",
     "vue-router": "^5.7.6",
     "vue-tsc": "^3.4.4"
-  },
-  "dependencies": {
-    "@comark/plugin-rangi": "^0.10.1"
   }
 }
