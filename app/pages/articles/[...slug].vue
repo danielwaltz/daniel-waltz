@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import rangi from "@comark/vue/plugins/rangi";
+import rangi from "@comark/plugin-rangi";
 import { Motion } from "motion-v";
 import { nord } from "rangi/themes";
 
