@@ -2,7 +2,6 @@
   "[javascript][javascriptreact][typescript][typescriptreact][vue][html][markdown][json][jsonc][yaml][dockercompose]": {
     "editor.codeActionsOnSave": {
       "source.fixAll.eslint": "explicit",
-      "source.fixAll.prettier": "never",
       "source.organizeImports": "never",
       "source.sort.json": "never",
       "source.sortImports": "never"
@@ -10,7 +9,7 @@
     "editor.formatOnSave": false
   },
   "chat.agent.enabled": false,
-  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.defaultFormatter": "oxc.oxc-vscode",
   "editor.formatOnSave": true,
   "eslint.codeActionsOnSave.mode": "problems",
   "eslint.enable": true,
@@ -28,7 +27,5 @@
     "dockercompose"
   ],
   "js/ts.preferences.importModuleSpecifier": "non-relative",
-  "js/ts.tsdk.path": "node_modules/typescript/lib",
-  "prettier.enable": true,
-  "prettier.prettierPath": "node_modules/prettier"
+  "js/ts.tsdk.path": "node_modules/typescript/lib"
 }
